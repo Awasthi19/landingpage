@@ -81,6 +81,12 @@ export default function Header() {
             Ripple
           </Link>
           <Link
+            href="/profile"
+            className="text-sm font-medium hover:text-[#06476d] transition-colors"
+          >
+            Founder
+          </Link>
+          <Link
             href="#contact"
             className="text-sm font-medium hover:text-[#06476d] transition-colors"
           >
@@ -154,6 +160,13 @@ export default function Header() {
               className="text-sm font-medium hover:text-[#06476d] transition-colors py-2"
             >
               Contact
+            </Link>
+            <Link
+              href="/profile"
+              onClick={closeMenu}
+              className="text-sm font-medium hover:text-[#06476d] transition-colors py-2"
+            >
+              Founder
             </Link>
             <div className="pt-4 border-t">
               <Link href="#contact" onClick={closeMenu}>
